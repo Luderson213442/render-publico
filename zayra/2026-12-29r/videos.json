@@ -1,0 +1,27 @@
+{
+ "D29_0900_ritual_virgem": {
+  "html": "virgem/index.html",
+  "voz": "virgem/voz.mp3",
+  "musica": "musica/portal.mp3"
+ },
+ "D29_2100_ritual_leao": {
+  "html": "leao2/index.html",
+  "voz": "leao2/voz.mp3",
+  "musica": "musica/eon.mp3"
+ },
+ "D30_0900_ritual_cancer": {
+  "html": "cancer2/index.html",
+  "voz": "cancer2/voz.mp3",
+  "musica": "musica/portal.mp3"
+ },
+ "D30_2100_ritual_capricornio": {
+  "html": "capricornio2/index.html",
+  "voz": "capricornio2/voz.mp3",
+  "musica": "musica/eon.mp3"
+ },
+ "D31_0900_ritual_aquario": {
+  "html": "aquario/index.html",
+  "voz": "aquario/voz.mp3",
+  "musica": "musica/portal.mp3"
+ }
+}
