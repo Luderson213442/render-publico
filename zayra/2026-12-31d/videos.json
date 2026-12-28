@@ -1,0 +1,52 @@
+{
+ "D31_2100_dinheiro_touro": {
+  "html": "touroD/index.html",
+  "voz": "touroD/voz.mp3",
+  "musica": "musica/portal.mp3"
+ },
+ "J01_0900_dinheiro_peixes": {
+  "html": "peixesD/index.html",
+  "voz": "peixesD/voz.mp3",
+  "musica": "musica/eon.mp3"
+ },
+ "J01_2100_dinheiro_virgem": {
+  "html": "virgemD/index.html",
+  "voz": "virgemD/voz.mp3",
+  "musica": "musica/portal.mp3"
+ },
+ "J02_0900_dinheiro_aries": {
+  "html": "ariesD/index.html",
+  "voz": "ariesD/voz.mp3",
+  "musica": "musica/eon.mp3"
+ },
+ "J02_2100_dinheiro_leao": {
+  "html": "leaoD/index.html",
+  "voz": "leaoD/voz.mp3",
+  "musica": "musica/portal.mp3"
+ },
+ "J03_0900_dinheiro_escorpiao": {
+  "html": "escorpiaoD/index.html",
+  "voz": "escorpiaoD/voz.mp3",
+  "musica": "musica/eon.mp3"
+ },
+ "J03_2100_dinheiro_cancer": {
+  "html": "cancerD/index.html",
+  "voz": "cancerD/voz.mp3",
+  "musica": "musica/portal.mp3"
+ },
+ "J04_0900_dinheiro_gemeos": {
+  "html": "gemeosD/index.html",
+  "voz": "gemeosD/voz.mp3",
+  "musica": "musica/eon.mp3"
+ },
+ "J04_2100_dinheiro_libra": {
+  "html": "libraD/index.html",
+  "voz": "libraD/voz.mp3",
+  "musica": "musica/portal.mp3"
+ },
+ "J05_0900_dinheiro_sagitario": {
+  "html": "sagitarioD/index.html",
+  "voz": "sagitarioD/voz.mp3",
+  "musica": "musica/eon.mp3"
+ }
+}
