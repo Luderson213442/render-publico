@@ -1,0 +1,32 @@
+name: leve
+run-name: leve ${{ inputs.origem }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      origem: { description: "Tag da release com os MP4 (ex.: zayra-123)", required: true }
+      nomes: { description: "Vídeos separados por vírgula, sem .mp4", required: true }
+
+permissions: { contents: write }
+env: { GH_TOKEN: "${{ github.token }}", TAG: "zayra-${{ github.run_id }}" }
+
+jobs:
+  preparo:
+    runs-on: ubuntu-latest
+    outputs: { nomes: "${{ steps.c.outputs.nomes }}" }
+    env: { N: "${{ inputs.nomes }}" }
+    steps:
+      - run: gh release create "$TAG" -R "${{ github.repository }}" --prerelease --title "$TAG (temporário)" --notes "versão de celular, apagar depois de baixar"
+      - id: c
+        run: python3 -c "import json,os; print('nomes='+json.dumps([n.strip() for n in os.environ['N'].split(',') if n.strip()]))" >> "$GITHUB_OUTPUT"
+
+  video:
+    needs: preparo
+    runs-on: ubuntu-latest
+    strategy: { fail-fast: false, matrix: { nome: "${{ fromJSON(needs.preparo.outputs.nomes) }}" } }
+    env: { V: "${{ matrix.nome }}", O: "${{ inputs.origem }}" }
+    steps:
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: gh release download "$O" -R "${{ github.repository }}" -p "$V.mp4" -D entra
+      - run: ffmpeg -y -v error -i "entra/$V.mp4" -vf scale=1280:720:flags=lanczos -c:v libx264 -preset slow -crf 27 -maxrate 1400k -bufsize 2800k -pix_fmt yuv420p -g 60 -c:a aac -b:a 96k -movflags +faststart "$V.mp4"
+      - run: gh release upload "$TAG" "$V.mp4" -R "${{ github.repository }}" --clobber
