@@ -1,0 +1,98 @@
+{
+ "gaveta-aries": {
+  "html": "por-signo/aries.html",
+  "voz": "por-signo/aries/final.mp3",
+  "tamanho": [
+   1920,
+   1080
+  ]
+ },
+ "gaveta-touro": {
+  "html": "por-signo/touro.html",
+  "voz": "por-signo/touro/final.mp3",
+  "tamanho": [
+   1920,
+   1080
+  ]
+ },
+ "gaveta-gemeos": {
+  "html": "por-signo/gemeos.html",
+  "voz": "por-signo/gemeos/final.mp3",
+  "tamanho": [
+   1920,
+   1080
+  ]
+ },
+ "gaveta-cancer": {
+  "html": "por-signo/cancer.html",
+  "voz": "por-signo/cancer/final.mp3",
+  "tamanho": [
+   1920,
+   1080
+  ]
+ },
+ "gaveta-leao": {
+  "html": "por-signo/leao.html",
+  "voz": "por-signo/leao/final.mp3",
+  "tamanho": [
+   1920,
+   1080
+  ]
+ },
+ "gaveta-virgem": {
+  "html": "por-signo/virgem.html",
+  "voz": "por-signo/virgem/final.mp3",
+  "tamanho": [
+   1920,
+   1080
+  ]
+ },
+ "gaveta-libra": {
+  "html": "por-signo/libra.html",
+  "voz": "por-signo/libra/final.mp3",
+  "tamanho": [
+   1920,
+   1080
+  ]
+ },
+ "gaveta-escorpiao": {
+  "html": "por-signo/escorpiao.html",
+  "voz": "por-signo/escorpiao/final.mp3",
+  "tamanho": [
+   1920,
+   1080
+  ]
+ },
+ "gaveta-sagitario": {
+  "html": "por-signo/sagitario.html",
+  "voz": "por-signo/sagitario/final.mp3",
+  "tamanho": [
+   1920,
+   1080
+  ]
+ },
+ "gaveta-capricornio": {
+  "html": "por-signo/capricornio.html",
+  "voz": "por-signo/capricornio/final.mp3",
+  "tamanho": [
+   1920,
+   1080
+  ]
+ },
+ "gaveta-aquario": {
+  "html": "por-signo/aquario.html",
+  "voz": "por-signo/aquario/final.mp3",
+  "tamanho": [
+   1920,
+   1080
+  ]
+ },
+ "gaveta-peixes": {
+  "html": "por-signo/peixes.html",
+  "voz": "por-signo/peixes/final.mp3",
+  "tamanho": [
+   1920,
+   1080
+  ]
+ }
+}

@@ -1,6 +1,7 @@
 """Zayra Tarot: render determinístico de um vídeo pôster (HTML + motor) no GitHub Actions. 08/12/2026.
 Uso: python zayra_render.py <pasta> <nome>   (ex.: zayra/2026-12-08 03_escolha_carta)
 <pasta>/videos.json → { nome: { html: "videos-poster/p08_x.html", voz: "audio/nome.mp3", musica: "musica/portal.mp3" } }
+Opcionais: tamanho [1920, 1080]; sem "musica", o som de "voz" já está pronto e vai direto.
 Captura quadro a quadro com render(i/30) (mesmo tempo da página com ?t=), ffmpeg 1080x1920 30 fps CRF 19 com a voz,
 depois a música por baixo (voz -14 LUFS, música -25 LUFS com ducking). Saída: <nome>.mp4 na raiz."""
 import asyncio, json, subprocess, sys, time, zlib
@@ -17,7 +18,7 @@ def dur(f):
 async def render():
     voz = P / V['voz']
     async with async_playwright() as p:
-        b = await p.chromium.launch(args=['--allow-file-access-from-files']); pg = await b.new_page(viewport={'width': 1080, 'height': 1920})
+        b = await p.chromium.launch(args=['--allow-file-access-from-files']); pg = await b.new_page(viewport=dict(zip(('width', 'height'), V.get('tamanho', [1080, 1920]))))
         PL = V.get('player')   # player da semana (SET_T/PRONTO/DUR) ou vídeo pôster (render/__pronto/DURACAO)
         if PL: arq, q = PL.split('?'); await pg.goto((P / arq).as_uri() + '?' + q); await pg.wait_for_function('window.PRONTO===true', timeout=120000); assert not await pg.evaluate('window.ERRO||null')
         else: await pg.goto((P / V['html']).as_uri() + '?t=0&render'); await pg.wait_for_function('window.__pronto===true', timeout=120000)
@@ -48,4 +49,6 @@ def mixa():
     print(f'{N}.mp4 com música {m.stem} a partir de {ini}s', flush=True)
 
 
-asyncio.run(render()); mixa()
+asyncio.run(render())
+if V.get('musica'): mixa()
+else: Path('mudo.mp4').rename(f'{N}.mp4')   # som já veio pronto
