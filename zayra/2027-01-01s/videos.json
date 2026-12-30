@@ -1,0 +1,32 @@
+{
+ "J01_1500_sorte_leao": {
+  "html": "leaoS/index.html",
+  "voz": "leaoS/voz.mp3",
+  "musica": "musica/portal.mp3"
+ },
+ "J02_1500_sorte_virgem": {
+  "html": "virgemS/index.html",
+  "voz": "virgemS/voz.mp3",
+  "musica": "musica/eon.mp3"
+ },
+ "J03_1500_sorte_touro": {
+  "html": "touroS/index.html",
+  "voz": "touroS/voz.mp3",
+  "musica": "musica/portal.mp3"
+ },
+ "J04_1500_sorte_peixes": {
+  "html": "peixesS/index.html",
+  "voz": "peixesS/voz.mp3",
+  "musica": "musica/eon.mp3"
+ },
+ "J05_1500_sorte_escorpiao": {
+  "html": "escorpiaoS/index.html",
+  "voz": "escorpiaoS/voz.mp3",
+  "musica": "musica/portal.mp3"
+ },
+ "J05_2100_sorte_cancer": {
+  "html": "cancerS/index.html",
+  "voz": "cancerS/voz.mp3",
+  "musica": "musica/eon.mp3"
+ }
+}
